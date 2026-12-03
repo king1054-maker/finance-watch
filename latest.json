@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-11-19T00:54:45Z",
+  "updated_at": "2026-12-03T01:17:33Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
@@ -449,6 +449,17 @@
       "quoted_posts": [],
       "evidence_status": "public_mirror_individual_post_page",
       "retrieval_note": "nitter.cf公开单帖页面显示作者、日期、原帖ID及正文；只保存短摘录以遵守引用长度限制。"
+    },
+    {
+      "id": "x:2125031634575695990",
+      "author": "xy_xtony",
+      "published_at": "2026-11-24T00:59:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2125031634575695990",
+      "body_excerpt": "A股我买到3000W了 […] 如果再跌5%~10%，会加到4000W。 90%都是创业板指数基金，准备拿4年",
+      "is_complete": false,
+      "quoted_posts": [],
+      "retrieval_note": "历史漏报补录；公开转载核对正文、作者、原帖ID及分钟级发布时间：https://xzhishu.com/tweets/604b233f-5236-483b-a9ca-0811257c57dd；未直接核验X原站。",
+      "evidence_status": "public_mirror"
     }
   ],
   "consumer_rules": [
