@@ -2,14 +2,14 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-03T01:17:33Z",
+  "updated_at": "2026-12-11T01:16:19Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
     "original_post_access": "public_profile_mirror",
     "reply_timeline_access": "public_mirror_partial",
     "method": "public_profile_mirror",
-    "note": "2026-11-18：公开镜像单帖页核对新增及补录；X原站403。XiaoYao_Capital公开回复镜像最新可见11月6日，覆盖不完整。"
+    "note": "2026-12-11：公开索引覆盖xy_xtony至12月10日部分帖子；XiaoYao_Capital时间线及回复仍未完整取得，覆盖异常持续。"
   },
   "watchlist": [
     {
@@ -460,6 +460,17 @@
       "quoted_posts": [],
       "retrieval_note": "历史漏报补录；公开转载核对正文、作者、原帖ID及分钟级发布时间：https://xzhishu.com/tweets/604b233f-5236-483b-a9ca-0811257c57dd；未直接核验X原站。",
       "evidence_status": "public_mirror"
+    },
+    {
+      "id": "x:2130832919799398730",
+      "author": "xy_xtony",
+      "published_at": "2026-12-10T01:12:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2130832919799398730",
+      "body_excerpt": "英伟达都跑了，小赚一点。 […] 准备做空比特币，量子危机悬在头上，比特币还是要归零的。",
+      "is_complete": false,
+      "quoted_posts": [],
+      "evidence_status": "public_mirror_excerpt_with_status_id",
+      "retrieval_note": "X指数榜与XTI公开单帖页交叉核对，分钟级时间；未直接核验X原站。https://xzhishu.com/tweets/ed497161-0fb5-41ab-a6ab-fa0bcf3adc6e ; https://aidukey.uk/post/2130832919799398730"
     }
   ],
   "consumer_rules": [
