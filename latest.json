@@ -2,7 +2,7 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-13T00:33:28Z",
+  "updated_at": "2026-12-18T00:50:19Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
@@ -520,6 +520,17 @@
       ],
       "evidence_status": "public_mirror_individual_post_page",
       "retrieval_note": "公开单帖镜像核对作者、正文、分钟级日期及可见引用关系；未直接读取X原站。https://www.teapawt.org/xy_xtony/status/2131393744176074971"
+    },
+    {
+      "id": "x:2132288966116180404",
+      "author": "xy_xtony",
+      "published_at": "2026-12-14T01:38:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2132288966116180404",
+      "body_excerpt": "普通人 小资金 交易的第一桶金 就是等，等一个个确定性机会 集中力量出手，重仓梭哈， 是普通人交易唯一的选择，",
+      "is_complete": false,
+      "quoted_posts": [],
+      "evidence_status": "public_mirror_individual_post_page",
+      "retrieval_note": "通过公开单帖镜像核对作者、原帖ID、日期及短摘录；SoPilot与X指数榜亦列出同一作者和内容。未直接读取X原站。"
     }
   ],
   "consumer_rules": [
