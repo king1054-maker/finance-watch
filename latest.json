@@ -2,14 +2,14 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-18T00:50:19Z",
+  "updated_at": "2026-12-19T01:19:52Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
     "original_post_access": "public_profile_mirror",
     "reply_timeline_access": "public_mirror_partial",
     "method": "public_profile_mirror",
-    "note": "2026-12-13：公开镜像取得xy_xtony至12月12日部分帖子；XiaoYao_Capital镜像最新可见原创为11月6日，回复覆盖仍不完整。"
+    "note": "2026-12-19：SoPilot创作者页可见xy_xtony截至12月17日的同步信息，并核实12月16日新帖；XiaoYao_Capital最近7天未取得可靠公开时间线，回复覆盖不完整。"
   },
   "watchlist": [
     {
@@ -531,6 +531,17 @@
       "quoted_posts": [],
       "evidence_status": "public_mirror_individual_post_page",
       "retrieval_note": "通过公开单帖镜像核对作者、原帖ID、日期及短摘录；SoPilot与X指数榜亦列出同一作者和内容。未直接读取X原站。"
+    },
+    {
+      "id": "x:2131313583195889808",
+      "author": "xy_xtony",
+      "published_at": "2026-12-16T01:39:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2131313583195889808",
+      "body_excerpt": "明年（2027年）的目标争取在上半年赚5~10倍",
+      "is_complete": false,
+      "quoted_posts": [],
+      "evidence_status": "public_mirror_creator_page_with_x_status_link",
+      "retrieval_note": "SoPilot创作者页列出该帖正文摘录、作者及X原帖链接；页面显示北京时间2026-12-16 09:39。未直接读取X原站；仅保存短摘录。"
     }
   ],
   "consumer_rules": [
