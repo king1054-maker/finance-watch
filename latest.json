@@ -2,14 +2,14 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-20T00:36:27Z",
+  "updated_at": "2026-12-22T01:10:07Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
     "original_post_access": "public_index_mirror",
     "reply_timeline_access": "public_mirror_partial",
     "method": "public_index_mirror",
-    "note": "2026-12-20：X指数榜单帖详情页核实xy_xtony于12月18日至19日的4条新增投资相关帖子；SoPilot创作者页最近同步时间为12月19日00:15，非完整时间线。XiaoYao_Capital最近7天未取得可靠公开时间线，回复覆盖不完整。"
+    "note": "2026-12-22：X指数榜单帖详情页核对xy_xtony于12月21日09:47发布的新帖及原X链接；SoPilot最近同步时间为12月20日00:15:26，非完整时间线。XiaoYao_Capital最近7天未取得可靠公开时间线，回复覆盖不完整。"
   },
   "watchlist": [
     {
@@ -586,6 +586,17 @@
       "quoted_posts": [],
       "evidence_status": "public_mirror_individual_post_page",
       "retrieval_note": "X指数榜单帖详情页核对作者、原帖ID、北京时间2026-12-19 02:14及摘录；未直接读取X原站。"
+    },
+    {
+      "id": "x:2134828099544252909",
+      "author": "xy_xtony",
+      "published_at": "2026-12-21T01:47:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2134828099544252909",
+      "body_excerpt": "现在我每次开单我都会耐心等他那个反抽后再进场",
+      "is_complete": false,
+      "quoted_posts": [],
+      "evidence_status": "public_index_individual_post_page_with_original_x_link",
+      "retrieval_note": "X指数榜单帖详情页核对作者、原帖链接、发布时间与正文摘录；未直接读取X原站。"
     }
   ],
   "consumer_rules": [
