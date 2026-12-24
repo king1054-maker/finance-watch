@@ -2,14 +2,14 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-22T01:10:07Z",
+  "updated_at": "2026-12-24T01:10:35Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
     "original_post_access": "public_index_mirror",
     "reply_timeline_access": "public_mirror_partial",
-    "method": "public_index_mirror",
-    "note": "2026-12-22：X指数榜单帖详情页核对xy_xtony于12月21日09:47发布的新帖及原X链接；SoPilot最近同步时间为12月20日00:15:26，非完整时间线。XiaoYao_Capital最近7天未取得可靠公开时间线，回复覆盖不完整。"
+    "method": "public_index_mirror_and_sopilot",
+    "note": "2026-12-24：SoPilot创作者页于2026-12-24 00:15:24显示最近同步；核对到xy_xtony于2026-12-14 05:52发布的期货交易帖，X单帖原站访问失败，正文仅保留短摘录。X指数榜近期搜索未发现12月22日至24日新增投资操作帖。XiaoYao_Capital最近7天未取得可靠时间线，回复覆盖不完整。"
   },
   "watchlist": [
     {
@@ -597,6 +597,17 @@
       "quoted_posts": [],
       "evidence_status": "public_index_individual_post_page_with_original_x_link",
       "retrieval_note": "X指数榜单帖详情页核对作者、原帖链接、发布时间与正文摘录；未直接读取X原站。"
+    },
+    {
+      "id": "x:2132353082180931984",
+      "author": "xy_xtony",
+      "published_at": "2026-12-13T21:52:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2132353082180931984",
+      "body_excerpt": "什么都不用学，随便开单，错了止损，对了拿住，做大盈亏比",
+      "is_complete": false,
+      "quoted_posts": [],
+      "evidence_status": "public_creator_topic_page_with_x_status_link",
+      "retrieval_note": "SoPilot话题详情页列出作者、北京时间2026-12-14 05:52及原帖链接；X原站单帖访问失败。仅保存短摘录。"
     }
   ],
   "consumer_rules": [
