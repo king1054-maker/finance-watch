@@ -2,14 +2,14 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-25T01:06:58Z",
+  "updated_at": "2026-12-29T01:23:46Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
     "original_post_access": "public_index_mirror",
     "reply_timeline_access": "public_mirror_partial",
     "method": "public_index_mirror_and_sopilot",
-    "note": "2026-12-25：X指数榜单帖详情页发现并核对xy_xtony新帖，X原站单帖链接可确认但网页工具无法打开；XiaoYao_Capital近7天公开索引未取得可靠时间线，不能确认无新帖。"
+    "note": "2026-12-29：SoPilot最近同步12月28日00:15；公开镜像补齐12月27日原帖ID。XiaoYao_Capital可靠时间线仍未获取。"
   },
   "watchlist": [
     {
@@ -619,6 +619,17 @@
       "quoted_posts": [],
       "evidence_status": "public_index_individual_post_page",
       "retrieval_note": "X指数榜单帖详情页核对作者、原帖链接、日期及短摘录；页面标示2026-12-24发布，帖内时间为2026-12-25 02:08（UTC+8）。X原站单帖访问失败。"
+    },
+    {
+      "id": "x:2137210100024819834",
+      "author": "xy_xtony",
+      "published_at": "2026-12-27T15:32:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2137210100024819834",
+      "body_excerpt": "前高5.1会假突破，高度不好说，可能5.15，最多5.3，然后还会走暴跌。",
+      "is_complete": true,
+      "quoted_posts": [],
+      "evidence_status": "public_mirror_individual_post_page",
+      "retrieval_note": "12月29日补录；公开单帖镜像与X指数榜核对作者、正文、日期及原帖ID；未直接读取X原站，交易标的未获取。https://www.xitter.gq/xy_xtony/status/2137210100024819834"
     }
   ],
   "consumer_rules": [
