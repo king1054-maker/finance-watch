@@ -2,14 +2,14 @@
   "schema_version": "2.0.0",
   "title": "财经人物灵动岛",
   "format": "original_excerpts_with_quoted_posts",
-  "updated_at": "2026-12-29T01:23:46Z",
+  "updated_at": "2027-01-02T00:51:02Z",
   "coverage": {
     "status": "partial",
     "complete_timeline": false,
     "original_post_access": "public_index_mirror",
     "reply_timeline_access": "public_mirror_partial",
     "method": "public_index_mirror_and_sopilot",
-    "note": "2026-12-29：SoPilot最近同步12月28日00:15；公开镜像补齐12月27日原帖ID。XiaoYao_Capital可靠时间线仍未获取。"
+    "note": "2027-01-02：SoPilot最近同步1月1日00:15；X指数榜可见1月1日帖子；XiaoYao_Capital可靠时间线仍未获取。"
   },
   "watchlist": [
     {
@@ -630,6 +630,17 @@
       "quoted_posts": [],
       "evidence_status": "public_mirror_individual_post_page",
       "retrieval_note": "12月29日补录；公开单帖镜像与X指数榜核对作者、正文、日期及原帖ID；未直接读取X原站，交易标的未获取。https://www.xitter.gq/xy_xtony/status/2137210100024819834"
+    },
+    {
+      "id": "x:2138509799616925907",
+      "author": "xy_xtony",
+      "published_at": "2026-12-31T05:37:00Z",
+      "source_url": "https://x.com/xy_xtony/status/2138509799616925907",
+      "body_excerpt": "准备重仓做空比特币，做空比特币将是2027年开年最大的机会。",
+      "is_complete": true,
+      "quoted_posts": [],
+      "evidence_status": "public_mirror_individual_post_page",
+      "retrieval_note": "2027-01-02补录；X指数榜与公开单帖镜像交叉核对作者、正文、日期及原帖ID；X原站未直接读取。https://www.xitter.gq/xy_xtony/status/2138509799616925907"
     }
   ],
   "consumer_rules": [
